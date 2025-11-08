@@ -1,0 +1,6 @@
+@lab10api_HostAddress = http://localhost:5072
+
+GET {{lab10api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
